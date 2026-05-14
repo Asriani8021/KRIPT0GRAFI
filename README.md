@@ -1,0 +1,1 @@
+# KRIPT0GRAFI
